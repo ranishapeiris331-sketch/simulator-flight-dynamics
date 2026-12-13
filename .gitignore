@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.godot/
+node_modules/
+build/
+dist/
+out/
+bin/
+obj/
+slprj/
+*.class
+*.log
